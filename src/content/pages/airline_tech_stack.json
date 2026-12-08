@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "Inside My Airline Tech Stack",
+    "subtitle": "69 systems and 52 integrations, across every part of an airline",
+    "byline": "Syed Jalal Syed Hussain · Airline IT Systems & API Integration Leader · CIO, Flightlink"
+  },
+  "stats": [
+    {
+      "id": "s1",
+      "value": "28 Years",
+      "label": "5 Airlines"
+    },
+    {
+      "id": "s2",
+      "value": "69",
+      "label": "Systems"
+    },
+    {
+      "id": "s3",
+      "value": "52",
+      "label": "Integrations"
+    },
+    {
+      "id": "s4",
+      "value": "25",
+      "label": "Airlines"
+    },
+    {
+      "id": "s5",
+      "value": "21",
+      "label": "RAPID Roll-outs"
+    }
+  ],
+  "deliveredAt": [
+    {
+      "id": "d1",
+      "name": "Emirates Group"
+    },
+    {
+      "id": "d2",
+      "name": "Qatar Airways"
+    },
+    {
+      "id": "d3",
+      "name": "flydubai"
+    },
+    {
+      "id": "d4",
+      "name": "Air Arabia"
+    },
+    {
+      "id": "d5",
+      "name": "Flightlink"
+    },
+    {
+      "id": "d6",
+      "name": "Accelya (RAPID)"
+    },
+    {
+      "id": "d7",
+      "name": "QAPCO"
+    }
+  ],
+  "cta": {
+    "label": "Discuss an airline IT project with us",
+    "href": "/contact"
+  }
+}

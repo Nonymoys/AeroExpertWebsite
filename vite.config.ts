@@ -342,11 +342,15 @@ export default defineConfig(({
   isSsrBuild
 }) => ((configValue, mergeResolvedConfig) => typeof configValue === "function" ? async (...configArgs) => mergeResolvedConfig(await configValue(...configArgs)) : (async () => mergeResolvedConfig(await configValue))())({
   envPrefix: ["VITE_", "SITE_"],
-  plugins: [react({
-    babel: {
-      plugins: [sourceMapperPlugin]
-    }
-  }), ssrCjsCompatPlugin(), ssrDevPlugin(), worktreePreviewPlugin(), apiDevPlugin(), formatOverridesPlugin(__dirname), contentPlugin(), ...(mode === "development" ? [devToolsPlugin() as Plugin, fullStoryPlugin(), errorInterceptorPlugin(), mediaVersionsPlugin() as Plugin] : [])],
+plugins: [
+  react(),
+  ssrCjsCompatPlugin(),
+  ssrDevPlugin(),
+  worktreePreviewPlugin(),
+  apiDevPlugin(),
+  formatOverridesPlugin(__dirname),
+  contentPlugin()
+],
   resolve: {
     dedupe: ["react", "react-dom", "react-router"],
     alias: {
@@ -431,6 +435,4 @@ export default defineConfig(({
       }
     }
   }
-}, (resolvedConfig) => mergeViteConfig(resolvedConfig, {
-  plugins: [hmrGatePlugin()]
-})));
+}, (resolvedConfig) => mergeViteConfig(resolvedConfig, {})));
